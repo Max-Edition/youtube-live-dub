@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="8" x2="86" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="18" y1="22" x2="78" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+  <rect x="20" y="38" width="7" height="20" rx="3.5" fill="url(#accent)"/>
+  <rect x="32" y="25" width="7" height="46" rx="3.5" fill="url(#accent)"/>
+  <rect x="44" y="18" width="8" height="60" rx="4" fill="url(#accent)"/>
+  <rect x="57" y="29" width="7" height="38" rx="3.5" fill="url(#accent)"/>
+  <rect x="69" y="40" width="7" height="16" rx="3.5" fill="url(#accent)"/>
+  <circle cx="75" cy="22" r="7" fill="#34D399" stroke="#0F172A" stroke-width="2.5"/>
+</svg>

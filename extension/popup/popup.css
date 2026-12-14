@@ -1,0 +1,205 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 332px;
+  background: hsl(224, 34%, 10%);
+  color: hsl(214, 32%, 94%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 14px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h1 {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.sub {
+  font-size: 11px;
+  color: hsl(215, 20%, 64%);
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.badge.checking {
+  background: hsla(43, 96%, 56%, 0.16);
+  color: hsl(43, 96%, 68%);
+}
+
+.badge.ok {
+  background: hsla(156, 72%, 45%, 0.18);
+  color: hsl(156, 72%, 62%);
+}
+
+.badge.warn {
+  background: hsla(32, 95%, 52%, 0.2);
+  color: hsl(35, 96%, 68%);
+}
+
+.badge.err {
+  background: hsla(0, 84%, 58%, 0.18);
+  color: hsl(0, 88%, 72%);
+}
+
+.alert {
+  font-size: 12px;
+  line-height: 1.45;
+  padding: 10px 11px;
+  border-radius: 10px;
+  background: hsla(0, 72%, 50%, 0.14);
+  border: 1px solid hsla(0, 72%, 55%, 0.35);
+  color: hsl(0, 90%, 84%);
+}
+
+.alert.warn {
+  background: hsla(38, 92%, 50%, 0.14);
+  border-color: hsla(38, 92%, 55%, 0.38);
+  color: hsl(42, 95%, 82%);
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.meta-box {
+  background: hsla(222, 32%, 16%, 0.9);
+  border: 1px solid hsla(217, 28%, 32%, 0.45);
+  border-radius: 10px;
+  padding: 9px 11px;
+}
+
+.meta-label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: hsl(215, 20%, 60%);
+  margin-bottom: 3px;
+}
+
+.meta-title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #f1f5f9;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.field-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.lang-select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid hsla(217, 28%, 34%, 0.65);
+  background: hsla(222, 32%, 16%, 0.95);
+  color: #f1f5f9;
+  font-size: 12.5px;
+  font-weight: 500;
+  outline: none;
+}
+
+.lang-select:focus {
+  border-color: hsl(199, 89%, 58%);
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, hsl(199, 89%, 48%), hsl(245, 78%, 62%));
+  cursor: pointer;
+  transition: filter 140ms ease;
+}
+
+.primary-btn:hover {
+  filter: brightness(1.08);
+}
+
+.primary-btn.stop {
+  background: linear-gradient(135deg, hsl(350, 78%, 54%), hsl(12, 78%, 50%));
+}
+
+.ghost-btn {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid hsla(217, 28%, 38%, 0.6);
+  background: transparent;
+  color: hsl(214, 24%, 84%);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ghost-btn:hover {
+  background: hsla(217, 28%, 28%, 0.4);
+  color: #fff;
+}
+
+.hint {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: hsl(215, 20%, 74%);
+  background: hsla(222, 32%, 16%, 0.85);
+  border: 1px solid hsla(217, 28%, 32%, 0.45);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: hsl(215, 18%, 56%);
+  border-top: 1px solid hsla(217, 28%, 30%, 0.4);
+  padding-top: 9px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: hsl(199, 89%, 70%);
+}
+
+.hidden {
+  display: none !important;
+}

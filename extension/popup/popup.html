@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YouTube Live Dub</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="head">
+      <div class="logo-wrap">
+        <img src="../icons/icon.svg" alt="" width="30" height="30" />
+        <div>
+          <h1>YouTube Live Dub</h1>
+          <p class="sub">Real-time speech translation</p>
+        </div>
+      </div>
+      <span id="backendBadge" class="badge checking">Checking...</span>
+    </header>
+
+    <section id="alertBox" class="alert hidden"></section>
+
+    <section id="youtubeControls" class="controls hidden">
+      <div class="meta-box">
+        <div class="meta-label">Current video</div>
+        <div id="videoTitle" class="meta-title">-</div>
+      </div>
+
+      <label class="field-box">
+        <span class="meta-label">Target language</span>
+        <select id="langSelect" class="lang-select">
+          <option value="en">English (EN)</option>
+          <option value="es">Spanish (ES)</option>
+          <option value="de">German (DE)</option>
+          <option value="fr">French (FR)</option>
+          <option value="uk">Ukrainian (UK)</option>
+          <option value="pl">Polish (PL)</option>
+          <option value="ja">Japanese (JA)</option>
+          <option value="ru">Russian (RU)</option>
+        </select>
+      </label>
+
+      <button id="toggleDubBtn" class="primary-btn" type="button">Start live dub</button>
+      <button id="openPanelBtn" class="ghost-btn" type="button">Open player mixer</button>
+    </section>
+
+    <section id="nonYoutubeHint" class="hint hidden">
+      Open any video on <strong>youtube.com</strong>. The translation mixer button also appears inside the YouTube player bar.
+    </section>
+
+    <footer class="foot">
+      <span>Local proxy: <code>127.0.0.1:8765</code></span>
+      <span id="activeCount"></span>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
